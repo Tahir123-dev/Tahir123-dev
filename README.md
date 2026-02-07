@@ -1,50 +1,14 @@
-**Hi there, I'm Tahir.**
-**Data Scientist | Python Developer | Statistics & Probability Enthusiast**
-
-I am a Data Scientist dedicated to uncovering patterns and building predictive models. I specialize in leveraging statistical rigor and Python to transform raw data into clear, actionable strategies.
-
-**Data Science Toolbox**
-Languages: Python (Pandas, NumPy, Scikit-learn, Matplotlib), SQL
-
-Mathematics: Probability, Inferential Statistics, Linear Regression, Hypothesis Testing
-
-Modeling: Machine Learning Algorithms, Data Cleaning, Exploratory Data Analysis (EDA)
-
-Environment: Jupyter Notebooks, Git, VS Code
-
-**What I Do**
-Statistical Analysis: Applying advanced probability and statistics to validate data trends.
-
-Data Engineering: Writing efficient SQL queries and Python scripts to manage and process large datasets.
-
-Predictive Modeling: Building and tuning machine learning models to solve real-world problems.
-
-**Beyond the Code**
-When I’m not analyzing datasets, you can find me:
-
-Anime: Exploring different worlds and art styles.
-
-Football: Watching matches or discussing tactics.
-
-**Reach Me**
-LinkedIn: linkedin.com/in/yourusername
-
-Email: talhafreeed10@gmail.com
-
-Portfolio: yourportfolio.com
+# 💫 About Me:
+I am tahir an aspiring data scientist , I enjoy finding insights and solving problems with data <br>I am currently learning machine learning
 
 
-<!--
-**Tahir123-dev/Tahir123-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/m.tahir17123) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:talhafreed10@gmail.com) 
 
-Here are some ideas to get you started:
+# 💻 Tech Stack:
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Fun Facts:
+
+I Love Anime & Football.<br>
+I am Trying to go GYM regularly.
