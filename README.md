@@ -1,9 +1,9 @@
-##Hi there, I'm Tahir.
-#Data Scientist | Python Developer | Statistics & Probability Enthusiast
+**Hi there, I'm Tahir.**
+**Data Scientist | Python Developer | Statistics & Probability Enthusiast**
 
 I am a Data Scientist dedicated to uncovering patterns and building predictive models. I specialize in leveraging statistical rigor and Python to transform raw data into clear, actionable strategies.
 
-##Data Science Toolbox
+**Data Science Toolbox**
 Languages: Python (Pandas, NumPy, Scikit-learn, Matplotlib), SQL
 
 Mathematics: Probability, Inferential Statistics, Linear Regression, Hypothesis Testing
@@ -12,21 +12,21 @@ Modeling: Machine Learning Algorithms, Data Cleaning, Exploratory Data Analysis 
 
 Environment: Jupyter Notebooks, Git, VS Code
 
-##What I Do
+**What I Do**
 Statistical Analysis: Applying advanced probability and statistics to validate data trends.
 
 Data Engineering: Writing efficient SQL queries and Python scripts to manage and process large datasets.
 
 Predictive Modeling: Building and tuning machine learning models to solve real-world problems.
 
-##Beyond the Code
+**Beyond the Code**
 When I’m not analyzing datasets, you can find me:
 
 Anime: Exploring different worlds and art styles.
 
 Football: Watching matches or discussing tactics.
 
-Reach Me
+**Reach Me**
 LinkedIn: linkedin.com/in/yourusername
 
 Email: talhafreeed10@gmail.com
